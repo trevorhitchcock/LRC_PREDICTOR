@@ -362,6 +362,10 @@ The largest errors tend to happen in extreme late-game states where only two pla
 
 The model performs best on fuller board states and has higher error in sparse late-game states.
 
+The scatter plot below compares model predictions against Monte Carlo estimates. Most points lie close to the diagonal line, showing that the model's predictions generally align well with Monte Carlo simulation results.
+
+![Model predictions vs Monte Carlo estimates](visualizations/model_vs_monte_carlo.png)
+
 The clearest pattern is that prediction error increases when fewer players still have chips. This makes sense because late-game LRC states are more sensitive to single die rolls. When only two or three players have chips, one `L`, `R`, or `C` result can significantly change the outcome.
 
 ![Average error by number of players still holding chips](visualizations/error_by_players_with_chips.png)
